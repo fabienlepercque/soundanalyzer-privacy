@@ -30,7 +30,7 @@ Dernière mise à jour : mars 2026 / Last updated: March 2026
 
 ## 🇫🇷 Français
 
-Cette application est un sonomètre qui mesure le niveau sonore 
+Cette application est un analyseur de spectre et sonomètre qui mesure le niveau sonore 
 ambiant en temps réel.
 
 1. Collecte de données
